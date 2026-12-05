@@ -1,0 +1,2 @@
+Icons from Lucide (https://lucide.dev), ISC License.
+Rendered to PNG for this project.
